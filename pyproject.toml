@@ -74,7 +74,7 @@ select = ["I"]
 authors = [
     {name = "byeonhyeok", email = "bhrevol@gmail.com"},
 ]
-license = {text = "MIT"}
+license = "MIT"
 requires-python = ">=3.12,<4.0"
 dependencies = [
     "click>=8.0.1",

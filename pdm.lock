@@ -2037,13 +2037,13 @@ files = [
 
 [[package]]
 name = "types-tqdm"
-version = "4.70.0.20261215"
+version = "4.70.0.20261216"
 requires_python = ">=3.10"
 summary = "Typing stubs for tqdm"
 groups = ["tests"]
 files = [
-    {file = "types_tqdm-4.70.0.20261215-py3-none-any.whl", hash = "sha256:d352fb54fb6e15c3e3dce8fe3a889f2d035c79189a35637c9a584f1de270ccc5"},
-    {file = "types_tqdm-4.70.0.20261215.tar.gz", hash = "sha256:353da11fc505a6159346996ded812f556e99ebced93e2900cbdee3159c236bc5"},
+    {file = "types_tqdm-4.70.0.20261216-py3-none-any.whl", hash = "sha256:25ed825e545b89625c37a77175ee3551cfc2cbaa0257d4f4f6da98f919f32578"},
+    {file = "types_tqdm-4.70.0.20261216.tar.gz", hash = "sha256:1a4218e807228734ff35f420cc740d57aa1fa471956dc627484cbff285376f68"},
 ]
 
 [[package]]

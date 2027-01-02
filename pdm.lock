@@ -937,13 +937,13 @@ files = [
 
 [[package]]
 name = "imagesize"
-version = "2.0.1"
+version = "2.0.3"
 requires_python = ">=3.10"
 summary = "Get image size from headers (BMP/PNG/JPEG/JPEG2000/GIF/TIFF/SVG/Netpbm/WebP/AVIF/HEIC/HEIF)"
 groups = ["docs"]
 files = [
-    {file = "imagesize-2.0.1-py3-none-any.whl", hash = "sha256:ea0c9a0384df69ed86a943a15cde37d0360b82491b3910dc2215e202e62b5b02"},
-    {file = "imagesize-2.0.1.tar.gz", hash = "sha256:b2ba6a4dea487a7ebcd53248d3476aca449d30db12a2dde5e0c5ca9624fd77e5"},
+    {file = "imagesize-2.0.3-py3-none-any.whl", hash = "sha256:db707a48f86200feb69d329b1b41af53c87354aa094987e542f7f1f3623838c5"},
+    {file = "imagesize-2.0.3.tar.gz", hash = "sha256:b8ab763e4ccac42ba1c74a8de03beecb663ec2a826bc3394c939e97980880608"},
 ]
 
 [[package]]
@@ -1909,7 +1909,7 @@ files = [
 
 [[package]]
 name = "sphinx-click"
-version = "6.3.0"
+version = "6.4.0"
 requires_python = ">=3.11"
 summary = "Sphinx extension that automatically documents click applications"
 groups = ["docs"]
@@ -1919,8 +1919,8 @@ dependencies = [
     "sphinx>=4.0",
 ]
 files = [
-    {file = "sphinx_click-6.3.0-py3-none-any.whl", hash = "sha256:5d2200a86316f2c75490f148268df66dffd74dc480ef8bdd0c5a8098c954cd38"},
-    {file = "sphinx_click-6.3.0.tar.gz", hash = "sha256:2bff8b793c9ffd65609409e15a65f1f019caf02ad160ebe8837b1fa4e1bc1bc0"},
+    {file = "sphinx_click-6.4.0-py3-none-any.whl", hash = "sha256:068cae6b65ab9b477984370a44500e7e8d6816f89984526a774aa9d38fe5d02b"},
+    {file = "sphinx_click-6.4.0.tar.gz", hash = "sha256:fb4cc6fdc0981e2143a340fc93e0d7cde933db12df7080abd6b595b5f5b0391d"},
 ]
 
 [[package]]
